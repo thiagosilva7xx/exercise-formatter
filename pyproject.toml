@@ -1,0 +1,30 @@
+[project]
+name = "exercise-formatter"
+version = "1.0.0b1"
+description = "Pipeline de extração e representação estrutural de exercícios (TCC)"
+requires-python = ">=3.11"
+readme = "README.md"
+# O programa é AGPL-3.0-or-later (o texto integral está em LICENSE). A forma
+# em texto (expressão SPDX, PEP 639) exige um setuptools recente (77 ou mais).
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+docx = ["python-docx>=1.2.0"]
+# Só a interface gráfica usa estes dois: o Pillow desenha as imagens no lugar
+# delas no texto, e o sv-ttk (MIT, ~85 KB) é o tema da janela. Sem eles a janela
+# funciona (tema clam, "[imagem]"). Quem usa a biblioteca ou a CLI não precisa.
+gui = ["Pillow>=10.0.0,<13", "sv-ttk>=2.6.0"]
+# Só para **conferir** PDFs gerados (páginas e texto): os testes da exportação
+# com o LibreOffice de verdade e a ferramenta de empacotamento. Quem exporta
+# PDF não precisa dele.
+pdfcheck = ["pypdf>=4.0.0"]
+# Leitura de PDF como formato de ENTRADA (extraction/pdf.py) — propósito
+# diferente de "pdfcheck", que só confere o PDF de saída gerado pelo
+# LibreOffice. PyMuPDF é dual licenciado AGPL v3 / comercial (Artifex);
+# este projeto usa a AGPL, decisão tomada e documentada no README.
+pdfin = ["PyMuPDF>=1.28.0,<2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

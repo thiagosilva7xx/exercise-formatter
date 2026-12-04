@@ -1,0 +1,54 @@
+{
+  "fonte": "tests/fixtures/txt/espacamento_inconsistente.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é a raiz quadrada de 144?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "10"
+        },
+        {
+          "rotulo": "B",
+          "texto": "12"
+        },
+        {
+          "rotulo": "C",
+          "texto": "14"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual é o valor de pi arredondado para duas casas decimais?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "3,14"
+        },
+        {
+          "rotulo": "B",
+          "texto": "3,41"
+        }
+      ]
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Quanto é 100 dividido por 4?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "20"
+        },
+        {
+          "rotulo": "B",
+          "texto": "25"
+        }
+      ]
+    }
+  ]
+}

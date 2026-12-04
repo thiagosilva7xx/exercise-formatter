@@ -1,0 +1,44 @@
+{
+  "fonte": "tests/fixtures/txt/com_bom.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é a capital do Brasil?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Rio de Janeiro"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Brasília"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Salvador"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual é a capital de Portugal?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Porto"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Lisboa"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Braga"
+        }
+      ]
+    }
+  ]
+}

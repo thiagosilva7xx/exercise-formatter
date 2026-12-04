@@ -1,0 +1,86 @@
+{
+  "fonte": "tests/fixtures/txt/numeracao_paren_tres.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é a fórmula química da água?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "CO2"
+        },
+        {
+          "rotulo": "B",
+          "texto": "H2O"
+        },
+        {
+          "rotulo": "C",
+          "texto": "O2"
+        },
+        {
+          "rotulo": "D",
+          "texto": "NaCl"
+        },
+        {
+          "rotulo": "E",
+          "texto": "CH4"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Quem foi o primeiro presidente do Brasil?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Getúlio Vargas"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Deodoro da Fonseca"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Floriano Peixoto"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Prudente de Morais"
+        },
+        {
+          "rotulo": "E",
+          "texto": "Campos Sales"
+        }
+      ]
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Qual é o resultado de 15 x 4?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "45"
+        },
+        {
+          "rotulo": "B",
+          "texto": "50"
+        },
+        {
+          "rotulo": "C",
+          "texto": "60"
+        },
+        {
+          "rotulo": "D",
+          "texto": "65"
+        },
+        {
+          "rotulo": "E",
+          "texto": "70"
+        }
+      ]
+    }
+  ]
+}

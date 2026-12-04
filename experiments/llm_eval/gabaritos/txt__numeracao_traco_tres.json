@@ -1,0 +1,62 @@
+{
+  "fonte": "tests/fixtures/txt/numeracao_traco_tres.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "01",
+      "enunciado": "Qual órgão é responsável pelo bombeamento do sangue?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Pulmão"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Fígado"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Coração"
+        }
+      ]
+    },
+    {
+      "identificador": "02",
+      "enunciado": "Qual é a unidade básica da vida?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Tecido"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Célula"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Órgão"
+        }
+      ]
+    },
+    {
+      "identificador": "03",
+      "enunciado": "O que as plantas produzem durante a fotossíntese?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Glicose e oxigênio"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Apenas gás carbônico"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Somente água"
+        }
+      ]
+    }
+  ]
+}

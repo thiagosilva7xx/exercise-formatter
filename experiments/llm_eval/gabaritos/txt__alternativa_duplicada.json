@@ -1,0 +1,48 @@
+{
+  "fonte": "tests/fixtures/txt/alternativa_duplicada.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o maior oceano do planeta?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Atlântico"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Pacífico"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Índico"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Ártico"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual é o menor continente?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Europa"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Oceania"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Antártida"
+        }
+      ]
+    }
+  ]
+}

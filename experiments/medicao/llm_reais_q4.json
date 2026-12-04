@@ -1,0 +1,403 @@
+{
+ "tau": 0.5,
+ "versao": "pre",
+ "documentos": [
+  {
+   "doc": "2024_SISTEMATICA2_6oANO_prova.pdf.pdf",
+   "consultas": 47,
+   "do_programa": 43,
+   "extracao": 16.652208800000153,
+   "llm": 43.9976256000009,
+   "subida_incluida": 19.39469899999858,
+   "contagens_sem": [
+    "55",
+    "0",
+    "9"
+   ],
+   "contagens_com": [
+    "44",
+    "0",
+    "9"
+   ],
+   "esperado": null,
+   "trocas": 11,
+   "secoes_com_aux_sem": 9,
+   "secoes_com_aux_com": 9
+  },
+  {
+   "doc": "2024_SISTEMATICA2_7oANO_prova.pdf.pdf",
+   "consultas": 47,
+   "do_programa": 43,
+   "extracao": 15.383007899999939,
+   "llm": 40.75361970000267,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "55",
+    "0",
+    "8"
+   ],
+   "contagens_com": [
+    "46",
+    "0",
+    "9"
+   ],
+   "esperado": [
+    "55",
+    "0",
+    "9"
+   ],
+   "trocas": 10,
+   "secoes_com_aux_sem": 8,
+   "secoes_com_aux_com": 9
+  },
+  {
+   "doc": "C5 - TEORIA.pdf",
+   "consultas": 8,
+   "do_programa": 8,
+   "extracao": 0.7919106999997894,
+   "llm": 10.931226700002298,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "0",
+    "0",
+    "7"
+   ],
+   "contagens_com": [
+    "0",
+    "0",
+    "7"
+   ],
+   "esperado": [
+    "0",
+    "0",
+    "7"
+   ],
+   "trocas": 0,
+   "secoes_com_aux_sem": 7,
+   "secoes_com_aux_com": 7
+  },
+  {
+   "doc": "C5E1.pdf",
+   "consultas": 30,
+   "do_programa": 30,
+   "extracao": 0.5037530999998125,
+   "llm": 26.92873519999921,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "29",
+    "0",
+    "0"
+   ],
+   "contagens_com": [
+    "29",
+    "0",
+    "0"
+   ],
+   "esperado": null,
+   "trocas": 0,
+   "secoes_com_aux_sem": 0,
+   "secoes_com_aux_com": 0
+  },
+  {
+   "doc": "C5E2.pdf",
+   "consultas": 32,
+   "do_programa": 32,
+   "extracao": 0.7280131000006804,
+   "llm": 33.89827669999977,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "34",
+    "0",
+    "0"
+   ],
+   "contagens_com": [
+    "31",
+    "0",
+    "0"
+   ],
+   "esperado": null,
+   "trocas": 3,
+   "secoes_com_aux_sem": 0,
+   "secoes_com_aux_com": 0
+  },
+  {
+   "doc": "C6E1.pdf",
+   "consultas": 50,
+   "do_programa": 50,
+   "extracao": 1.1561112999988836,
+   "llm": 55.55979909999951,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "49",
+    "0",
+    "0"
+   ],
+   "contagens_com": [
+    "45",
+    "0",
+    "0"
+   ],
+   "esperado": null,
+   "trocas": 4,
+   "secoes_com_aux_sem": 0,
+   "secoes_com_aux_com": 0
+  },
+  {
+   "doc": "C6E2.pdf",
+   "consultas": 41,
+   "do_programa": 41,
+   "extracao": 0.9666308000014396,
+   "llm": 43.53362450000168,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "42",
+    "0",
+    "0"
+   ],
+   "contagens_com": [
+    "41",
+    "0",
+    "0"
+   ],
+   "esperado": null,
+   "trocas": 1,
+   "secoes_com_aux_sem": 0,
+   "secoes_com_aux_com": 0
+  },
+  {
+   "doc": "Geometria Analitica - Ponto e Reta 3a serie.pdf",
+   "consultas": 109,
+   "do_programa": 107,
+   "extracao": 0.8926354999985051,
+   "llm": 127.0070157000082,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "49",
+    "49",
+    "8"
+   ],
+   "contagens_com": [
+    "48",
+    "40",
+    "4"
+   ],
+   "esperado": [
+    "49",
+    "49",
+    "8"
+   ],
+   "trocas": 21,
+   "secoes_com_aux_sem": 17,
+   "secoes_com_aux_com": 11
+  },
+  {
+   "doc": "Geometria Euclidiana - Posicao Diedros e Plano Bissetor 1a serie.pdf",
+   "consultas": 77,
+   "do_programa": 70,
+   "extracao": 0.5607945000010659,
+   "llm": 105.97426459999406,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "35",
+    "35",
+    "6"
+   ],
+   "contagens_com": [
+    "33",
+    "32",
+    "6"
+   ],
+   "esperado": [
+    "35",
+    "35",
+    "6"
+   ],
+   "trocas": 8,
+   "secoes_com_aux_sem": 12,
+   "secoes_com_aux_com": 12
+  },
+  {
+   "doc": "Isomeria Geometrica e Optica - Guia Rapido.pdf",
+   "consultas": 45,
+   "do_programa": 35,
+   "extracao": 0.48549780000030296,
+   "llm": 65.88499820000106,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "15",
+    "10",
+    "11"
+   ],
+   "contagens_com": [
+    "12",
+    "0",
+    "12"
+   ],
+   "esperado": [
+    "10",
+    "10",
+    ""
+   ],
+   "trocas": 17,
+   "secoes_com_aux_sem": 12,
+   "secoes_com_aux_com": 13
+  },
+  {
+   "doc": "MHS Pendulo e Massa-Mola - Lista de Exercicios.pdf",
+   "consultas": 17,
+   "do_programa": 13,
+   "extracao": 0.36016509999899426,
+   "llm": 20.908163799997055,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "16",
+    "0",
+    "0"
+   ],
+   "contagens_com": [
+    "15",
+    "0",
+    "0"
+   ],
+   "esperado": [
+    "16",
+    "0",
+    ""
+   ],
+   "trocas": 1,
+   "secoes_com_aux_sem": 1,
+   "secoes_com_aux_com": 1
+  },
+  {
+   "doc": "Matematica Basica - Lista de Exercicios (do comeco).pdf",
+   "consultas": 99,
+   "do_programa": 93,
+   "extracao": 0.9254038999988552,
+   "llm": 103.97371420001036,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "49",
+    "49",
+    "9"
+   ],
+   "contagens_com": [
+    "9",
+    "43",
+    "2"
+   ],
+   "esperado": [
+    "49",
+    "49",
+    "9"
+   ],
+   "trocas": 26,
+   "secoes_com_aux_sem": 10,
+   "secoes_com_aux_com": 3
+  },
+  {
+   "doc": "Simulado_ENEM_Mat_3serie.pdf",
+   "consultas": 11,
+   "do_programa": 7,
+   "extracao": 0.5090571000000637,
+   "llm": 11.724732400001812,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "15",
+    "0",
+    "0"
+   ],
+   "contagens_com": [
+    "15",
+    "0",
+    "0"
+   ],
+   "esperado": [
+    "15",
+    "0",
+    ""
+   ],
+   "trocas": 0,
+   "secoes_com_aux_sem": 0,
+   "secoes_com_aux_com": 0
+  },
+  {
+   "doc": "aquecimento-física-Fenômenos Ondulatórios-25-11-2021-e965db2db879cd75d96c6d50461d48ee.pdf",
+   "consultas": 14,
+   "do_programa": 11,
+   "extracao": 0.7387884999989183,
+   "llm": 15.278695400000288,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "15",
+    "0",
+    "2"
+   ],
+   "contagens_com": [
+    "12",
+    "0",
+    "4"
+   ],
+   "esperado": [
+    "15",
+    "0",
+    ""
+   ],
+   "trocas": 5,
+   "secoes_com_aux_sem": 2,
+   "secoes_com_aux_com": 4
+  },
+  {
+   "doc": "edital-no-019-2023-resultado-final-do-concurso-seed-2022.pdf",
+   "consultas": 122,
+   "do_programa": 120,
+   "extracao": 70.3539337000002,
+   "llm": 94.7568494000152,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "0",
+    "0",
+    "0"
+   ],
+   "contagens_com": [
+    "0",
+    "0",
+    "0"
+   ],
+   "esperado": [
+    "0",
+    "0",
+    ""
+   ],
+   "trocas": 0,
+   "secoes_com_aux_sem": 0,
+   "secoes_com_aux_com": 0
+  },
+  {
+   "doc": "lista_questoes_selecionadas_24-09-2026_19h20.pdf",
+   "consultas": 55,
+   "do_programa": 48,
+   "extracao": 0.5738397000004625,
+   "llm": 68.49959019999187,
+   "subida_incluida": null,
+   "contagens_sem": [
+    "27",
+    "27",
+    "0"
+   ],
+   "contagens_com": [
+    "27",
+    "7",
+    "20"
+   ],
+   "esperado": [
+    "27",
+    "27",
+    ""
+   ],
+   "trocas": 20,
+   "secoes_com_aux_sem": 1,
+   "secoes_com_aux_com": 21
+  }
+ ],
+ "subida_do_servidor_s": 19.39469899999858
+}

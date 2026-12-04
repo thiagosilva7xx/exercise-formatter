@@ -1,0 +1,18 @@
+{
+  "fonte": "tests/fixtures/txt/discursive.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Explique, com suas palavras, o conceito de fotossíntese.",
+      "alternativas": []
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Descreva as principais causas da Revolução Industrial.",
+      "alternativas": []
+    }
+  ]
+}

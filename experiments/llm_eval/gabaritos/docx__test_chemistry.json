@@ -1,0 +1,52 @@
+{
+  "fonte": "tests/fixtures/docx/test_chemistry.docx",
+  "formato": "docx",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "A cal virgem (CaO) reage com a água: CaO + H2O → Ca(OH)2, que se dissocia em Ca2+ e 2 OH-. Qual é o número de oxidação do cálcio no íon formado?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "+1"
+        },
+        {
+          "rotulo": "B",
+          "texto": "+2"
+        },
+        {
+          "rotulo": "C",
+          "texto": "-2"
+        },
+        {
+          "rotulo": "D",
+          "texto": "zero"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "O calcário (CaCO3) é formado pelos íons Ca2+ e carbonato. Qual é a fórmula do íon carbonato?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "CO2"
+        },
+        {
+          "rotulo": "B",
+          "texto": "CO32-"
+        },
+        {
+          "rotulo": "C",
+          "texto": "H2CO3"
+        },
+        {
+          "rotulo": "D",
+          "texto": "CO"
+        }
+      ]
+    }
+  ]
+}

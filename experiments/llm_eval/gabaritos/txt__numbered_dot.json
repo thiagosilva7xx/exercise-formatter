@@ -1,0 +1,60 @@
+{
+  "fonte": "tests/fixtures/txt/numbered_dot.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é a capital do Brasil?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Rio de Janeiro"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Brasília"
+        },
+        {
+          "rotulo": "C",
+          "texto": "São Paulo"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Salvador"
+        },
+        {
+          "rotulo": "E",
+          "texto": "Belo Horizonte"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Quanto é sete vezes oito?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "54"
+        },
+        {
+          "rotulo": "B",
+          "texto": "56"
+        },
+        {
+          "rotulo": "C",
+          "texto": "58"
+        },
+        {
+          "rotulo": "D",
+          "texto": "60"
+        },
+        {
+          "rotulo": "E",
+          "texto": "64"
+        }
+      ]
+    }
+  ]
+}

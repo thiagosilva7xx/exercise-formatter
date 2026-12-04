@@ -1,0 +1,80 @@
+{
+  "fonte": "tests/fixtures/txt/numeracao_nao_sequencial.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é a capital da França?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Londres"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Paris"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Madri"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual é a capital da Itália?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Roma"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Milão"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Nápoles"
+        }
+      ]
+    },
+    {
+      "identificador": "5",
+      "enunciado": "Qual é a capital do Japão?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Osaka"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Quioto"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Tóquio"
+        }
+      ]
+    },
+    {
+      "identificador": "6",
+      "enunciado": "Qual é a capital do Canadá?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Toronto"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Ottawa"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Montreal"
+        }
+      ]
+    }
+  ]
+}

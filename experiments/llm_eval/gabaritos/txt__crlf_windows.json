@@ -1,0 +1,44 @@
+{
+  "fonte": "tests/fixtures/txt/crlf_windows.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o maior mamífero do planeta?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Elefante africano"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Baleia-azul"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Girafa"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual é a ave que não voa?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Águia"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Pinguim"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Andorinha"
+        }
+      ]
+    }
+  ]
+}

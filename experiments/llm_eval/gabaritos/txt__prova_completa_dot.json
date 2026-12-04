@@ -1,0 +1,86 @@
+{
+  "fonte": "tests/fixtures/txt/prova_completa_dot.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o maior bioma brasileiro em extensão territorial?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Cerrado"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Amazônia"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Caatinga"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Pantanal"
+        },
+        {
+          "rotulo": "E",
+          "texto": "Pampa"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "A Zona da Mata nordestina é caracterizada principalmente por qual atividade econômica histórica?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Pecuária extensiva"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Extrativismo mineral"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Cultivo da cana-de-açúcar"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Pesca industrial"
+        },
+        {
+          "rotulo": "E",
+          "texto": "Indústria automobilística"
+        }
+      ]
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Sobre o processo de urbanização brasileira no século XX, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Ocorreu de forma lenta e homogênea em todas as regiões do país."
+        },
+        {
+          "rotulo": "B",
+          "texto": "Foi intensificado pelo êxodo rural, especialmente a partir da década de 1950."
+        },
+        {
+          "rotulo": "C",
+          "texto": "Não teve relação com a industrialização do Sudeste."
+        },
+        {
+          "rotulo": "D",
+          "texto": "Resultou na diminuição da população das grandes capitais."
+        },
+        {
+          "rotulo": "E",
+          "texto": "Aconteceu antes do processo de industrialização."
+        }
+      ]
+    }
+  ]
+}

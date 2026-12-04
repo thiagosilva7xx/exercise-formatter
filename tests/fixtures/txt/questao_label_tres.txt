@@ -1,0 +1,17 @@
+Questão 1: O que é um algoritmo?
+A) Uma linguagem de programação específica
+B) Uma sequência finita de passos para resolver um problema
+C) Um tipo de computador
+D) Um erro de execução
+
+Questão 2: O que é uma estrutura de repetição?
+A) Um bloco que executa apenas uma vez
+B) Um bloco executado repetidamente enquanto uma condição for verdadeira
+C) Uma forma de declarar variáveis
+D) Um comentário no código
+
+Questão 3: Qual estrutura permite escolher entre caminhos diferentes?
+A) Estrutura condicional
+B) Estrutura de repetição
+C) Função recursiva
+D) Vetor

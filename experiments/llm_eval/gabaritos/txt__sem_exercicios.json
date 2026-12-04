@@ -1,0 +1,7 @@
+{
+  "fonte": "tests/fixtures/txt/sem_exercicios.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": []
+}

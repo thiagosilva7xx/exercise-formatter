@@ -1,0 +1,9 @@
+01 - Qual é o resultado de dois elevado a dez?
+(A) 512
+(B) 1024
+(C) 2048
+
+02 - Qual gás é mais abundante na atmosfera terrestre?
+(A) Oxigênio
+(B) Nitrogênio
+(C) Gás carbônico

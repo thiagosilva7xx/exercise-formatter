@@ -1,0 +1,27 @@
+{
+  "fonte": "tests/fixtures/docx/test_exam.docx",
+  "formato": "docx",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual foi a causa principal da Revolução Francesa?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "A crise financeira"
+        },
+        {
+          "rotulo": "B",
+          "texto": "A invasão estrangeira"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Leia o texto (disponível em: www.exemplo.com/texto) e explique.",
+      "alternativas": []
+    }
+  ]
+}

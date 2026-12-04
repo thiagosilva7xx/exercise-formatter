@@ -1,0 +1,59 @@
+{
+  "fonte": "tests/fixtures/txt/alternativas_faltando.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o símbolo químico do ouro?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Ag"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Au"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Fe"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual é o símbolo químico da prata?",
+      "alternativas": []
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Qual é o símbolo químico do ferro?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Fe"
+        }
+      ]
+    },
+    {
+      "identificador": "4",
+      "enunciado": "Qual é o símbolo químico do cobre?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Cu"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Co"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Cr"
+        }
+      ]
+    }
+  ]
+}

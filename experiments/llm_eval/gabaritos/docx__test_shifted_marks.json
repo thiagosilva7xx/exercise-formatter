@@ -1,0 +1,36 @@
+{
+  "fonte": "tests/fixtures/docx/test_shifted_marks.docx",
+  "formato": "docx",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Considere as reações:\nI. CaO(s) + H2O(ℓ) ⇌ Ca2+(aq) + 2OH− (aq)\n“Boletim Escolar Imaginário, 2001-02”. In: Arquivo de Exemplos.\nQue espécie tem carga negativa?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "o SO42−"
+        },
+        {
+          "rotulo": "B",
+          "texto": "nenhum"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Sem fórmula nenhuma.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "sim"
+        },
+        {
+          "rotulo": "B",
+          "texto": "não"
+        }
+      ]
+    }
+  ]
+}

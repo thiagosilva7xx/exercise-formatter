@@ -1,0 +1,54 @@
+{
+  "fonte": "tests/fixtures/docx/test_images.docx",
+  "formato": "docx",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o valor de [imagem] nesse caso?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "[imagem]"
+        },
+        {
+          "rotulo": "B",
+          "texto": "2π do total"
+        },
+        {
+          "rotulo": "C",
+          "texto": "[imagem] do volume inicial"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Compare [imagem] com [equação] e conclua.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "São iguais"
+        },
+        {
+          "rotulo": "B",
+          "texto": "São diferentes"
+        }
+      ]
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Questão sem imagem nenhuma.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Verdadeiro"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Falso"
+        }
+      ]
+    }
+  ]
+}

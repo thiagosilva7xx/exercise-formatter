@@ -1,0 +1,74 @@
+{
+  "fonte": "tests/fixtures/txt/questao_label_tres.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "O que é um algoritmo?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Uma linguagem de programação específica"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Uma sequência finita de passos para resolver um problema"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Um tipo de computador"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Um erro de execução"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "O que é uma estrutura de repetição?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Um bloco que executa apenas uma vez"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Um bloco executado repetidamente enquanto uma condição for verdadeira"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Uma forma de declarar variáveis"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Um comentário no código"
+        }
+      ]
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Qual estrutura permite escolher entre caminhos diferentes?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Estrutura condicional"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Estrutura de repetição"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Função recursiva"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Vetor"
+        }
+      ]
+    }
+  ]
+}

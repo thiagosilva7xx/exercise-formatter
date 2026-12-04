@@ -1,0 +1,35 @@
+{
+  "fonte": "tests/fixtures/txt/numero_inicio_de_linha.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Leia o trecho abaixo sobre a Semana de Arte Moderna.",
+      "alternativas": []
+    },
+    {
+      "identificador": "1922",
+      "enunciado": "Esse foi o ano em que o evento ocorreu no Theatro Municipal\nde São Paulo, marcando o início do modernismo brasileiro.\nCom base no trecho, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "O evento ocorreu no Rio de Janeiro."
+        },
+        {
+          "rotulo": "B",
+          "texto": "O evento ocorreu em São Paulo, em 1922."
+        },
+        {
+          "rotulo": "C",
+          "texto": "O evento não teve relação com o modernismo."
+        },
+        {
+          "rotulo": "D",
+          "texto": "O evento ocorreu no século XIX."
+        }
+      ]
+    }
+  ]
+}

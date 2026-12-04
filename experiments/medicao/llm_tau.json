@@ -1,0 +1,10 @@
+{
+ "q4": {
+  "versao": "pre",
+  "tau": 0.5
+ },
+ "tfidf": {
+  "versao": "pre",
+  "tau": 0.5
+ }
+}

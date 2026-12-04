@@ -1,0 +1,11 @@
+Questão 1: O que é uma variável em programação?
+A) Um valor fixo que nunca muda
+B) Um espaço de memória usado para armazenar dados
+C) Um tipo de função
+D) Um erro de sintaxe
+
+Questão 2: O que significa a sigla CPU?
+A) Central Process Unit
+B) Central Processing Unit
+C) Computer Personal Unit
+D) Central Programming Unit

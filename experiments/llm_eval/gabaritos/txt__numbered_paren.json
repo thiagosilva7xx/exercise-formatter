@@ -1,0 +1,60 @@
+{
+  "fonte": "tests/fixtures/txt/numbered_paren.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual planeta é conhecido como planeta vermelho?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Vênus"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Marte"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Júpiter"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Saturno"
+        },
+        {
+          "rotulo": "E",
+          "texto": "Mercúrio"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Quem escreveu Dom Casmurro?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "José de Alencar"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Machado de Assis"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Clarice Lispector"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Graciliano Ramos"
+        },
+        {
+          "rotulo": "E",
+          "texto": "Guimarães Rosa"
+        }
+      ]
+    }
+  ]
+}

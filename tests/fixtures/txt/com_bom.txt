@@ -1,0 +1,9 @@
+﻿1. Qual é a capital do Brasil?
+a) Rio de Janeiro
+b) Brasília
+c) Salvador
+
+2. Qual é a capital de Portugal?
+a) Porto
+b) Lisboa
+c) Braga

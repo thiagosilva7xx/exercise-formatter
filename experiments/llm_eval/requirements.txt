@@ -1,0 +1,12 @@
+# Dependências deste experimento, isoladas do pyproject.toml principal do
+# projeto (que não ganha nada daqui). Instale num venv à parte:
+#
+#   python -m venv experiments/llm_eval/.venv
+#   experiments/llm_eval/.venv/Scripts/activate
+#   pip install -r experiments/llm_eval/requirements.txt
+#
+# O gerador de gabarito (gerar_gabarito.py) não precisa de nada daqui: ele
+# importa exercise_formatter diretamente (pip install -e ".[docx]" na raiz
+# do projeto). As linhas abaixo são para os próximos passos (runner do LLM,
+# métricas, relatório) e entram conforme cada um for implementado — por ora
+# nenhuma foi necessária.

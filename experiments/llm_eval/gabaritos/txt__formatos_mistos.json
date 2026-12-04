@@ -1,0 +1,80 @@
+{
+  "fonte": "tests/fixtures/txt/formatos_mistos.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o planeta mais próximo do Sol?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Vênus"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Mercúrio"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Terra"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual é o maior planeta do Sistema Solar?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Saturno"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Júpiter"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Netuno"
+        }
+      ]
+    },
+    {
+      "identificador": "03",
+      "enunciado": "Qual planeta é conhecido como planeta vermelho?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Marte"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Vênus"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Plutão"
+        }
+      ]
+    },
+    {
+      "identificador": "4",
+      "enunciado": "Quantos planetas compõem o Sistema Solar?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Sete"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Oito"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Nove"
+        }
+      ]
+    }
+  ]
+}

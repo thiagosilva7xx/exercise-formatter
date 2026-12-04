@@ -1,0 +1,30 @@
+{
+  "fonte": "tests/fixtures/txt/multiline_statement.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Leia o texto abaixo com atenção antes de responder.\nO aquecimento global é um fenômeno complexo que envolve\ndiversos fatores climáticos e ambientais, incluindo a\nemissão de gases de efeito estufa pela atividade humana.\nCom base no texto, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "O aquecimento global não tem relação com atividades humanas."
+        },
+        {
+          "rotulo": "B",
+          "texto": "A emissão de gases de efeito estufa é um dos fatores envolvidos."
+        },
+        {
+          "rotulo": "C",
+          "texto": "O fenômeno é simples e depende de um único fator."
+        },
+        {
+          "rotulo": "D",
+          "texto": "Não há consenso científico sobre o tema."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "fonte": "tests/fixtures/txt/enunciado_vazio.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Alternativa sem enunciado antes dela"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Outra alternativa órfã"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Terceira alternativa"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Esta questão tem enunciado normal.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Primeira"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Segunda"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Terceira"
+        }
+      ]
+    }
+  ]
+}

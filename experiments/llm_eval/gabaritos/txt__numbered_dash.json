@@ -1,0 +1,44 @@
+{
+  "fonte": "tests/fixtures/txt/numbered_dash.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "01",
+      "enunciado": "Qual é o resultado de dois elevado a dez?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "512"
+        },
+        {
+          "rotulo": "B",
+          "texto": "1024"
+        },
+        {
+          "rotulo": "C",
+          "texto": "2048"
+        }
+      ]
+    },
+    {
+      "identificador": "02",
+      "enunciado": "Qual gás é mais abundante na atmosfera terrestre?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Oxigênio"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Nitrogênio"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Gás carbônico"
+        }
+      ]
+    }
+  ]
+}

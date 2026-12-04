@@ -1,0 +1,54 @@
+{
+  "fonte": "tests/fixtures/docx/test_mixed_styles.docx",
+  "formato": "docx",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "3",
+      "enunciado": "Qual é a capital do Brasil?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Brasília"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Rio de Janeiro"
+        }
+      ]
+    },
+    {
+      "identificador": "7",
+      "enunciado": "Calcule [equação] para x = 3.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "[equação]"
+        },
+        {
+          "rotulo": "B",
+          "texto": "9"
+        },
+        {
+          "rotulo": "C",
+          "texto": "12"
+        }
+      ]
+    },
+    {
+      "identificador": "12",
+      "enunciado": "Observe a figura [imagem]\ne responda:",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "[imagem] do total"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Nenhuma das anteriores"
+        }
+      ]
+    }
+  ]
+}

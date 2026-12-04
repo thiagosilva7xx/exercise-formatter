@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# testes
+.pytest_cache/
+
+# empacotamento: saída do PyInstaller (onedir/onefile) e a área de trabalho
+# do packaging/build.py, inclusive a cópia reduzida do LibreOffice que o
+# onedir embute (build/libreoffice e build/libreoffice-work; ver
+# packaging/README.md) — tudo sob build/ e dist/, então as duas entradas
+# abaixo já cobrem isso.
+build/
+dist/
+*.spec
+
+# documentos reais (não sintéticos) usados para testar manualmente: PDF ou
+# DOCX soltos fora dos fixtures versionados em tests/fixtures/. Os fixtures
+# ali são gerados por código (tests/fixtures/generate_docx_fixture.py) e
+# ficam liberados explicitamente logo abaixo.
+*.pdf
+*.docx
+!tests/fixtures/**/*.docx
+!tests/fixtures/**/*.pdf
+# os PDFs que o Word grava dos fixtures embutem fontes da Microsoft: não são
+# versionados, os testes os geram numa pasta temporária (README, "Fontes nos
+# fixtures")
+tests/fixtures/pdf/*_word.pdf
+# a saída de uma exportação com o nome padrão (<prova>_formatado.docx/.pdf) que cair ao lado dos fixtures
+# não é fixture: nenhum teste deve escrever ali (tests/conftest.py confere), e isto evita que ela seja
+# versionada por engano
+tests/fixtures/**/*_formatado.*
+
+# experiments/llm_eval (ver README.md, seção "Por que dois conjuntos"):
+# provas reais usadas no modo cego — possivelmente protegidas por direitos
+# autorais — e os gabaritos gerados a partir delas nunca são versionados.
+# gabaritos_reais/ tem JSON com o texto bruto da prova embutido (não é
+# .docx/.pdf, então a regra acima não o cobre); entrada_real/ é o nome
+# sugerido pelo README para quem preferir deixar os documentos de entrada
+# dentro do projeto em vez de apontar --entrada para uma pasta externa.
+experiments/llm_eval/gabaritos_reais/
+experiments/llm_eval/entrada_real/
+
+# metadados da instalação editável (pip install -e .)
+*.egg-info/
+
+# corpus de PDFs públicos e sintéticos: fica fora do repositório (<DADOS>\corpus), nunca entra aqui
+corpus/

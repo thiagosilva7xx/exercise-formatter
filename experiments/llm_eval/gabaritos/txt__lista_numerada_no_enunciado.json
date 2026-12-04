@@ -1,0 +1,50 @@
+{
+  "fonte": "tests/fixtures/txt/lista_numerada_no_enunciado.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Considere as etapas do método científico listadas abaixo:",
+      "alternativas": []
+    },
+    {
+      "identificador": "1",
+      "enunciado": "Observação do fenômeno",
+      "alternativas": []
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Formulação da hipótese",
+      "alternativas": []
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Experimentação",
+      "alternativas": []
+    },
+    {
+      "identificador": "4",
+      "enunciado": "Conclusão\nQuantas etapas foram listadas acima?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Duas"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Três"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Quatro"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Cinco"
+        }
+      ]
+    }
+  ]
+}

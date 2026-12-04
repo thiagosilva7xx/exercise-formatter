@@ -1,0 +1,52 @@
+{
+  "fonte": "tests/fixtures/txt/questao_label.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "O que é uma variável em programação?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Um valor fixo que nunca muda"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Um espaço de memória usado para armazenar dados"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Um tipo de função"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Um erro de sintaxe"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "O que significa a sigla CPU?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Central Process Unit"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Central Processing Unit"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Computer Personal Unit"
+        },
+        {
+          "rotulo": "D",
+          "texto": "Central Programming Unit"
+        }
+      ]
+    }
+  ]
+}

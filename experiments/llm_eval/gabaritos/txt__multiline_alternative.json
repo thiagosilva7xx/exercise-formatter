@@ -1,0 +1,26 @@
+{
+  "fonte": "tests/fixtures/txt/multiline_alternative.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Sobre o ciclo da água, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "A evaporação ocorre apenas em oceanos, nunca em rios,\nlagos ou qualquer outro corpo d'água menor que isso."
+        },
+        {
+          "rotulo": "B",
+          "texto": "A condensação forma as nuvens."
+        },
+        {
+          "rotulo": "C",
+          "texto": "A precipitação devolve a água à superfície."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "fonte": "tests/fixtures/txt/prova_discursiva.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Explique as principais causas da Revolução Francesa, considerando\nos aspectos econômicos, sociais e políticos do período.",
+      "alternativas": []
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Descreva o processo de independência do Brasil e aponte a\nparticipação das elites agrárias nesse processo.",
+      "alternativas": []
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Compare o regime militar brasileiro com o processo de\nredemocratização iniciado na década de 1980.",
+      "alternativas": []
+    }
+  ]
+}

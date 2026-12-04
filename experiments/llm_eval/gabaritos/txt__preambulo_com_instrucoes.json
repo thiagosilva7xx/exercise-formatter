@@ -1,0 +1,44 @@
+{
+  "fonte": "tests/fixtures/txt/preambulo_com_instrucoes.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o documento que estabelece os direitos fundamentais no Brasil?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Código Civil"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Constituição Federal"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Consolidação das Leis do Trabalho"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Em que ano foi promulgada a atual Constituição brasileira?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "1964"
+        },
+        {
+          "rotulo": "B",
+          "texto": "1985"
+        },
+        {
+          "rotulo": "C",
+          "texto": "1988"
+        }
+      ]
+    }
+  ]
+}

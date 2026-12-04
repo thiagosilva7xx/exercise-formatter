@@ -1,0 +1,18 @@
+pdf,status,origem,ex_obtido,sol_obtido,secoes_obtido,aux_obtido,ex_esperado,sol_esperado,secoes_esperado,secoes_com_aux_esperado,nota
+2024_SISTEMATICA2_6oANO_prova.pdf.pdf,vazio,contagem do PDF,55,0,9,0,,,,,SAS 6º ano: fora de pdfs_validacao; não entra na comparação
+2024_SISTEMATICA2_7oANO_prova.pdf.pdf,ok,"contagem do PDF (50 números distintos, 55 itens impressos, 9 cabeçalhos 'Matéria – Questões de X a Y')",55,0,8,0,55,0,9,,"CONFIRMADO: 50 números distintos (01 a 50) e 55 itens impressos: 21 a 25 saem em Inglês e em Espanhol (o aluno escolhe uma língua). Ler os 55 é decisão de projeto (zero perda), não divergência. 9 cabeçalhos 'Matéria – Questões de X a Y'; o programa lê 8 (falta o 'Língua Portuguesa – Questões de 01 a 10', p.2: há um texto-base entre o título e a questão 01)"
+C5 - TEORIA.pdf,ok,"conferido à mão em 8/11 pela estrutura do PDF, sem usar a saída do parser (etapa 7)",0,0,7,0,0,0,7,,"conferido à mão em 8/11 (etapa 7): 7 títulos numerados; só exemplos e dicas, sem exercícios"
+C5E1.pdf,fora_de_escopo,contagem do PDF,29,0,0,0,12,12,2,,slides PIC-AP (beta 2); exercícios distintos 'Ver solução'/'Ver enunciado'
+C5E2.pdf,fora_de_escopo,contagem do PDF,34,0,0,0,12,12,2,,slides PIC-AP (beta 2)
+C6E1.pdf,fora_de_escopo,contagem do PDF,49,0,0,0,12,12,2,,slides PIC-AP (beta 2)
+C6E2.pdf,fora_de_escopo,contagem do PDF,42,0,0,0,12,12,2,,slides PIC-AP (beta 2)
+Cartão de Confirmação.pdf,sem_texto,contagem do PDF,sem texto,sem texto,sem texto,sem texto,,,,,só imagem (sem OCR)
+Geometria Analitica - Ponto e Reta 3a serie.pdf,ok,49/49 já no gold desde 14b60ec (origem não registrada) + contagem do PDF + convenção 4.3 (seções),49,49,8,9,49,49,8,,8 títulos numerados (+ 8 'Exercícios' e 1 'Gabarito' = 17 com auxiliares)
+Geometria Euclidiana - Posicao Diedros e Plano Bissetor 1a serie.pdf,ok,"conferido à mão em 8/11 pela estrutura do PDF (etapa 7); 13 seções com auxiliares, 6 sem",35,35,6,6,35,35,6,13,"conferido à mão em 8/11 (etapa 7): 35/35 e 13 seções com auxiliares = 6 títulos numerados + 6 subtítulos de exercícios (o primeiro, 'Exercícios teóricos') + 'Gabarito'; sem auxiliares: 6. O parser lê 12 (falta o 'Exercícios teóricos')"
+Isomeria Geometrica e Optica - Guia Rapido.pdf,ok,"conferido à mão em 8/11 pela estrutura do PDF, sem usar a saída do parser (etapa 7)",15,10,11,1,10,10,,,"conferido à mão em 8/11 (etapa 7): Questões 1 a 10 (p.7) e Gabarito comentado 1 a 10 (p.8). Divergência do PARSER, não do gold: as 5 questões a mais (15 lidas) são os passos numerados das p.3 e p.4 (2 + 3). As 10 soluções (gabarito comentado, formato 'N x)') o parser já lê desde a etapa 5, e não 0; seções em aberto (6 pela convenção de títulos numerados, mas o guia tem subtítulos grandes)"
+MHS Pendulo e Massa-Mola - Lista de Exercicios.pdf,ok,contagem do PDF,16,0,0,1,16,0,,,seções em branco
+Matematica Basica - Lista de Exercicios (do comeco).pdf,ok,contagem do PDF + convenção 4.3 (seções 10 -> 9: o 'Gabarito' é auxiliar),49,49,9,1,49,49,9,,rótulos 1.1 a 9.x; gabarito na p.8; 9 blocos + '10 Gabarito' (a proposta conta 10; o Gabarito é auxiliar: 9)
+Simulado_ENEM_Mat_3serie.pdf,ok,contagem do PDF,15,0,0,0,15,0,,,QUESTÃO 01 a 15; seções em branco
+aquecimento-física-Fenômenos Ondulatórios-25-11-2021-e965db2db879cd75d96c6d50461d48ee.pdf,ok,contagem do PDF,15,0,2,0,15,0,,,5 'fixação' + 10 'vestibulares'; seções em branco
+edital-no-019-2023-resultado-final-do-concurso-seed-2022.pdf,ok,contagem do PDF,0,0,0,0,0,0,,,sem exercícios
+lista_questoes_selecionadas_24-09-2026_19h20.pdf,ok,contagem do PDF,27,27,0,1,27,27,,,QUESTÃO 1 a 27 e 27 'Resolução:'; seções em branco (ambíguo)

@@ -1,0 +1,13 @@
+1. Qual é a capital do Brasil?
+a) Rio de Janeiro
+b) Brasília
+c) São Paulo
+d) Salvador
+e) Belo Horizonte
+
+2. Quanto é sete vezes oito?
+a) 54
+b) 56
+c) 58
+d) 60
+e) 64

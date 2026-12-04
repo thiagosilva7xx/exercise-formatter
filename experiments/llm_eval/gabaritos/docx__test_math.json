@@ -1,0 +1,36 @@
+{
+  "fonte": "tests/fixtures/docx/test_math.docx",
+  "formato": "docx",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o valor de [equação] quando x = 3?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "[equação]"
+        },
+        {
+          "rotulo": "B",
+          "texto": "[equação] do total"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Resolva a equação:\n[equação em destaque]",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "x = 2"
+        },
+        {
+          "rotulo": "B",
+          "texto": "x = 3"
+        }
+      ]
+    }
+  ]
+}

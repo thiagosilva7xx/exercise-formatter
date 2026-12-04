@@ -1,0 +1,9 @@
+1.
+a) Alternativa sem enunciado antes dela
+b) Outra alternativa órfã
+c) Terceira alternativa
+
+2. Esta questão tem enunciado normal.
+a) Primeira
+b) Segunda
+c) Terceira

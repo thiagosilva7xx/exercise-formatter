@@ -1,0 +1,7 @@
+# Dependências deste diagnóstico, isoladas do pyproject.toml principal.
+# O PyMuPDF vem do extra pdfin do projeto (pip install -e ".[pdfin]");
+# Pillow, das folhas de contato (--saida). fontTools é opcional: sem ele o
+# diagnóstico roda, mas sem os nomes de glifo do programa CFF embutido nem
+# a consulta à --symbol-ttf.
+fonttools>=4.50
+Pillow>=10

@@ -1,0 +1,40 @@
+{
+  "fonte": "tests/fixtures/txt/malformed_ambiguous.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o maior planeta do sistema solar?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Terra"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Júpiter"
+        }
+      ]
+    },
+    {
+      "identificador": "3",
+      "enunciado": "Qual é o menor planeta do sistema solar?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Mercúrio"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Vênus"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Marte"
+        }
+      ]
+    }
+  ]
+}

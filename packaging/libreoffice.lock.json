@@ -1,0 +1,22 @@
+{
+  "_comment": "A versão do LibreOffice validada para o pacote em pasta (onedir). Para atualizar: packaging/README.md.",
+  "version": "26.8.0.3",
+  "buildid": "bce0998afefdbc355585ca324285661a2170ba77",
+  "msi": {
+    "file": "LibreOffice_26.8.0_Win_x86-64.msi",
+    "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.0/win/x86_64/LibreOffice_26.8.0_Win_x86-64.msi",
+    "sha256": "4AA6C6E1895F4055104EFFCB556BD3362D20C6AD707C149543304F395EF9DB95",
+    "size_bytes": 374906880,
+    "signer": "The Document Foundation"
+  },
+  "source": {
+    "url": "https://download.documentfoundation.org/libreoffice/src/26.8.0/",
+    "tarball": "libreoffice-26.8.0.3.tar.xz",
+    "tarball_signature": "libreoffice-26.8.0.3.tar.xz.asc"
+  },
+  "reduced": {
+    "_comment": "O que a redução da 26.8.0.3 produziu quando foi validada. Uma diferença não é erro, é um aviso: outra versão, ou um grupo que passou a falhar.",
+    "files": 2491,
+    "bytes": 455512263
+  }
+}

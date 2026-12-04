@@ -1,0 +1,3 @@
+# O LICENSE é a cópia literal da AGPL v3 de gnu.org, conferida por hash
+# (tests/unit/test_third_party.py): sem conversão de fim de linha.
+LICENSE text eol=lf

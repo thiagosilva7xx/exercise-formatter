@@ -1,0 +1,474 @@
+{
+ "formato": "v1 (texto + contexto, sem layout)",
+ "fonte": "data/val.jsonl (índice = id)",
+ "exemplos": [
+  {
+   "id": 618,
+   "template": "T32",
+   "ctx_before": [
+    null,
+    "Colégio Estadual Dom Pedro II • Avaliação de Humanidades e Ciências (1º Ano EM) • Prof. Marcos Vinícius Rocha"
+   ],
+   "target": "COLÉGIO ESTADUAL DOM PEDRO II – AVALIAÇÃO BIMESTRAL DE HUMANIDADES E CIÊNCIAS (1º Ano EM)",
+   "ctx_after": [
+    "Análise textual (Relógio de Pedra e Vento): No pátio antigo a sombra mede o dia, / O vento dobra a folha do caderno, / Cada segundo aprende geometria, / Entre o compasso breve e o traço eterno.",
+    "Módulo de História"
+   ],
+   "candidates": [
+    "cover",
+    "subject_heading"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] (vazio)\n[-1] Colégio Estadual Dom Pedro II • Avaliação de Humanidades e Ciências (1º Ano EM) • Prof. Marcos Vinícius Rocha\nBloco alvo:\nCOLÉGIO ESTADUAL DOM PEDRO II – AVALIAÇÃO BIMESTRAL DE HUMANIDADES E CIÊNCIAS (1º Ano EM)\nContexto seguinte:\n[+1] Análise textual (Relógio de Pedra e Vento): No pátio antigo a sombra mede o dia, / O vento dobra a folha do caderno, / Cada segundo aprende geometria, / Entre o compasso breve e o traço eterno.\n[+2] Módulo de História\nCandidatos: cover, subject_heading\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "97c4d85712173d863cd72d6eb70204e3186fa9e330292514b2e9326bbdf628eb",
+   "gbnf": "root ::= \"cover\" | \"subject_heading\"",
+   "rotulo_esperado": "cover",
+   "resposta_completa_esperada": "cover<|im_end|>"
+  },
+  {
+   "id": 244,
+   "template": "T29",
+   "ctx_before": [
+    null,
+    null
+   ],
+   "target": "Centro de Ensino Médio Serra Dourada • Avaliação de Matemática e Ciências (2º Ano EM) • Prof. Marcos Vinícius Rocha",
+   "ctx_after": [
+    "CENTRO DE ENSINO MÉDIO SERRA DOURADA – AVALIAÇÃO BIMESTRAL DE MATEMÁTICA E CIÊNCIAS (2º Ano EM)",
+    "ALUNO(A): ____________________________________________________ Nº: _____ TURMA: _______"
+   ],
+   "candidates": [
+    "header",
+    "solution_continuation",
+    "page_number"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] (vazio)\n[-1] (vazio)\nBloco alvo:\nCentro de Ensino Médio Serra Dourada • Avaliação de Matemática e Ciências (2º Ano EM) • Prof. Marcos Vinícius Rocha\nContexto seguinte:\n[+1] CENTRO DE ENSINO MÉDIO SERRA DOURADA – AVALIAÇÃO BIMESTRAL DE MATEMÁTICA E CIÊNCIAS (2º Ano EM)\n[+2] ALUNO(A): ____________________________________________________ Nº: _____ TURMA: _______\nCandidatos: header, solution_continuation, page_number\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "ad4faac3eb8d8aa0d88685f7d178fa50efcf96e07c3fa501460c2b798fdc9c50",
+   "gbnf": "root ::= \"header\" | \"solution_continuation\" | \"page_number\"",
+   "rotulo_esperado": "header",
+   "resposta_completa_esperada": "header<|im_end|>"
+  },
+  {
+   "id": 714,
+   "template": "T34",
+   "ctx_before": [
+    "Rascunho / Espaço para cálculos da questão 3",
+    "04. Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -10. Sabendo que o polinômio P(x) = 2x² + 10x possui soma parcial ∑ de coeficie … circular de raio r = √4 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta."
+   ],
+   "target": "Escola Técnica Vale do Sol – Documento pedagógico de avaliação interna (6º Ano EF)",
+   "ctx_after": [
+    "Página 1",
+    "Escola Técnica Vale do Sol • Avaliação de Matemática Fundamental (6º Ano EF) • Profa. Helena Vasconcelos"
+   ],
+   "candidates": [
+    "footer",
+    "figure_caption",
+    "noise"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] Rascunho / Espaço para cálculos da questão 3\n[-1] 04. Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -10. Sabendo que o polinômio P(x) = 2x² + 10x possui soma parcial ∑ de coeficie … circular de raio r = √4 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta.\nBloco alvo:\nEscola Técnica Vale do Sol – Documento pedagógico de avaliação interna (6º Ano EF)\nContexto seguinte:\n[+1] Página 1\n[+2] Escola Técnica Vale do Sol • Avaliação de Matemática Fundamental (6º Ano EF) • Profa. Helena Vasconcelos\nCandidatos: footer, figure_caption, noise\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "29ac545bc6c1aa3d158134127f71cbbdfa8ef4c55ecaa59116c071ce3b151a92",
+   "gbnf": "root ::= \"footer\" | \"figure_caption\" | \"noise\"",
+   "rotulo_esperado": "footer",
+   "resposta_completa_esperada": "footer<|im_end|>"
+  },
+  {
+   "id": 1134,
+   "template": "T32",
+   "ctx_before": [
+    "IV - O parâmetro final converge para √53 unidades após a simplificação algébrica.",
+    "Escola Técnica Vale do Sol – Documento pedagógico de avaliação interna (2º Ano EM)"
+   ],
+   "target": "Folha 1",
+   "ctx_after": [
+    null,
+    null
+   ],
+   "candidates": [
+    "page_number",
+    "noise",
+    "footer",
+    "figure_caption"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] IV - O parâmetro final converge para √53 unidades após a simplificação algébrica.\n[-1] Escola Técnica Vale do Sol – Documento pedagógico de avaliação interna (2º Ano EM)\nBloco alvo:\nFolha 1\nContexto seguinte:\n[+1] (vazio)\n[+2] (vazio)\nCandidatos: page_number, noise, footer, figure_caption\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "c791fb6352ba8c6e6863214be72a22cb10cce6683cdd934145cb241f7e8b3e53",
+   "gbnf": "root ::= \"page_number\" | \"noise\" | \"footer\" | \"figure_caption\"",
+   "rotulo_esperado": "page_number",
+   "resposta_completa_esperada": "page_number<|im_end|>"
+  },
+  {
+   "id": 25,
+   "template": "T29",
+   "ctx_before": [
+    "2. Transformações Químicas, Energia e Dinâmica Terrestre",
+    "As trocas térmicas ocorrem entre sistemas em temperaturas diferentes (ΔT ≥ 0 °C), conservando a massa total dos reagentes e produtos durante o processo físico-químico."
+   ],
+   "target": "Exercícios",
+   "ctx_after": [
+    "Questão 1 – Em um experimento calorimétrico realizado a 60 °C, uma amostra de volume 80 cm³ sofre variação energética proporcional a 9² J, mantendo densidade d ≥ 1,2 g/cm³ durante todo o intervalo observado.",
+    "A) O valor obtido é 72 cm², pois a relação trigonométrica satisfaz θ = 60°."
+   ],
+   "candidates": [
+    "section_title",
+    "cover"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] 2. Transformações Químicas, Energia e Dinâmica Terrestre\n[-1] As trocas térmicas ocorrem entre sistemas em temperaturas diferentes (ΔT ≥ 0 °C), conservando a massa total dos reagentes e produtos durante o processo físico-químico.\nBloco alvo:\nExercícios\nContexto seguinte:\n[+1] Questão 1 – Em um experimento calorimétrico realizado a 60 °C, uma amostra de volume 80 cm³ sofre variação energética proporcional a 9² J, mantendo densidade d ≥ 1,2 g/cm³ durante todo o intervalo observado.\n[+2] A) O valor obtido é 72 cm², pois a relação trigonométrica satisfaz θ = 60°.\nCandidatos: section_title, cover\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "9219b47e207ccf2dedca5011bb9e76e6f343a1b6c57e059f42088cddaca0dfc6",
+   "gbnf": "root ::= \"section_title\" | \"cover\"",
+   "rotulo_esperado": "section_title",
+   "resposta_completa_esperada": "section_title<|im_end|>"
+  },
+  {
+   "id": 207,
+   "template": "T34",
+   "ctx_before": [
+    "ALUNO(A): ____________________________________________________ Nº: _____ TURMA: _______",
+    "1. Funções, Geometria Plana e Relações Métricas"
+   ],
+   "target": "Nesta unidade revisamos propriedades de equações algébricas para x ≠ 0, soma finita ∑ de termos, razão trigonométrica do ângulo θ (0° ≤ θ ≤ 90°), cálculo de √2 e área de círculos com π ≈ 3,14.",
+   "ctx_after": [
+    "Exercícios",
+    "01. Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -7. Sabendo que o polinômio P(x) = 8x² + 7x possui soma parcial ∑ de coeficient … circular de raio r = √64 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta."
+   ],
+   "candidates": [
+    "section_body",
+    "solution_continuation"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] ALUNO(A): ____________________________________________________ Nº: _____ TURMA: _______\n[-1] 1. Funções, Geometria Plana e Relações Métricas\nBloco alvo:\nNesta unidade revisamos propriedades de equações algébricas para x ≠ 0, soma finita ∑ de termos, razão trigonométrica do ângulo θ (0° ≤ θ ≤ 90°), cálculo de √2 e área de círculos com π ≈ 3,14.\nContexto seguinte:\n[+1] Exercícios\n[+2] 01. Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -7. Sabendo que o polinômio P(x) = 8x² + 7x possui soma parcial ∑ de coeficient … circular de raio r = √64 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta.\nCandidatos: section_body, solution_continuation\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "69833502a964f2f1b7b5e889d8aa133a99a9d31d7b86f912221ebf151b51f225",
+   "gbnf": "root ::= \"section_body\" | \"solution_continuation\"",
+   "rotulo_esperado": "section_body",
+   "resposta_completa_esperada": "section_body<|im_end|>"
+  },
+  {
+   "id": 1034,
+   "template": "T30",
+   "ctx_before": [
+    "Colégio Integrado Monteiro Lobato • Avaliação de Português e Geografia (3º Ano EM) • Profa. Helena Vasconcelos",
+    "COLÉGIO INTEGRADO MONTEIRO LOBATO – AVALIAÇÃO BIMESTRAL DE PORTUGUÊS E GEOGRAFIA (3º Ano EM)"
+   ],
+   "target": "Português e Geografia – Questões de 01 a 05",
+   "ctx_after": [
+    "Relógio de Pedra e Vento — No pátio antigo a sombra mede o dia, / O vento dobra a folha do caderno, / Cada segundo aprende geometria, / Entre o compasso breve e o traço eterno.",
+    "QUESTÃO 01 — Na leitura analítica do período apresentado, observa-se que a progressão temática articula causa e consequência por meio de operadores argumentativos específicos do registro formal contemporâneo."
+   ],
+   "candidates": [
+    "header",
+    "subject_heading"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] Colégio Integrado Monteiro Lobato • Avaliação de Português e Geografia (3º Ano EM) • Profa. Helena Vasconcelos\n[-1] COLÉGIO INTEGRADO MONTEIRO LOBATO – AVALIAÇÃO BIMESTRAL DE PORTUGUÊS E GEOGRAFIA (3º Ano EM)\nBloco alvo:\nPortuguês e Geografia – Questões de 01 a 05\nContexto seguinte:\n[+1] Relógio de Pedra e Vento — No pátio antigo a sombra mede o dia, / O vento dobra a folha do caderno, / Cada segundo aprende geometria, / Entre o compasso breve e o traço eterno.\n[+2] QUESTÃO 01 — Na leitura analítica do período apresentado, observa-se que a progressão temática articula causa e consequência por meio de operadores argumentativos específicos do registro formal contemporâneo.\nCandidatos: header, subject_heading\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "9edf26c4fc78c6c78d94046e29e9b75f234207dd795ca3877e4ffe8c4660205d",
+   "gbnf": "root ::= \"header\" | \"subject_heading\"",
+   "rotulo_esperado": "subject_heading",
+   "resposta_completa_esperada": "subject_heading<|im_end|>"
+  },
+  {
+   "id": 163,
+   "template": "T33",
+   "ctx_before": [
+    "Biologia e Física – Questões de 01 a 06",
+    "Leia o texto-base a seguir para responder às questões 1 e 3."
+   ],
+   "target": "O avanço das redes de monitoramento ambiental permite comparar séries históricas de pluviosidade, radiação solar e biodiversidade em diferentes biomas brasileiros ao longo das últimas décadas.",
+   "ctx_after": [
+    "QUESTÃO 01 — Em um experimento calorimétrico realizado a 60 °C, uma amostra de volume 30 cm³ sofre variação energética proporcional a 4² J, mantendo densidade d ≥ 1,2 g/cm³ durante todo o intervalo observado.",
+    "(A) 12 cm²"
+   ],
+   "candidates": [
+    "shared_text",
+    "section_body",
+    "alternative"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] Biologia e Física – Questões de 01 a 06\n[-1] Leia o texto-base a seguir para responder às questões 1 e 3.\nBloco alvo:\nO avanço das redes de monitoramento ambiental permite comparar séries históricas de pluviosidade, radiação solar e biodiversidade em diferentes biomas brasileiros ao longo das últimas décadas.\nContexto seguinte:\n[+1] QUESTÃO 01 — Em um experimento calorimétrico realizado a 60 °C, uma amostra de volume 30 cm³ sofre variação energética proporcional a 4² J, mantendo densidade d ≥ 1,2 g/cm³ durante todo o intervalo observado.\n[+2] (A) 12 cm²\nCandidatos: shared_text, section_body, alternative\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "c01940eea201c4646e2b674b4fd614f82a4b0dd8d435f24d2988f246f7075bf7",
+   "gbnf": "root ::= \"shared_text\" | \"section_body\" | \"alternative\"",
+   "rotulo_esperado": "shared_text",
+   "resposta_completa_esperada": "shared_text<|im_end|>"
+  },
+  {
+   "id": 792,
+   "template": "T30",
+   "ctx_before": [
+    "Português e Geografia – Questões de 01 a 05",
+    "Cartografia da Chuva — Cai sobre o telhado o mapa da manhã, / Rios de prata correm na calçada, / A nuvem tece um fio de lã, / Na rua silenciosa e recém-lavada."
+   ],
+   "target": "QUESTÃO 01 — Na leitura analítica do período apresentado, observa-se que a progressão temática articula causa e consequência por meio de operadores argumentativos específicos do registro formal contemporâneo.",
+   "ctx_after": [
+    "i) 15 cm²",
+    "ii) 11 unidades"
+   ],
+   "candidates": [
+    "exercise_start",
+    "exercise_continuation",
+    "alternative"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] Português e Geografia – Questões de 01 a 05\n[-1] Cartografia da Chuva — Cai sobre o telhado o mapa da manhã, / Rios de prata correm na calçada, / A nuvem tece um fio de lã, / Na rua silenciosa e recém-lavada.\nBloco alvo:\nQUESTÃO 01 — Na leitura analítica do período apresentado, observa-se que a progressão temática articula causa e consequência por meio de operadores argumentativos específicos do registro formal contemporâneo.\nContexto seguinte:\n[+1] i) 15 cm²\n[+2] ii) 11 unidades\nCandidatos: exercise_start, exercise_continuation, alternative\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "d722527c6468caa2fd9ca9148857169cad17166d68877179212f4760f9794f77",
+   "gbnf": "root ::= \"exercise_start\" | \"exercise_continuation\" | \"alternative\"",
+   "rotulo_esperado": "exercise_start",
+   "resposta_completa_esperada": "exercise_start<|im_end|>"
+  },
+  {
+   "id": 1055,
+   "template": "T30",
+   "ctx_before": [
+    "Resolução: Questão 3: Alternativa D. Aplicando a relação com x ≠ -10 e ∠θ = 45°, obtém-se 28.",
+    "QUESTÃO 04 — Uma bacia hidrográfica apresenta área de 720 km² e declividade média ∠θ = 15°, registrando índice pluviométrico anual superior ou igual a 300 mm (P ≥ 300 mm)."
+   ],
+   "target": "Etapa Medida (cm²) Variação (°C)",
+   "ctx_after": [
+    "Inicial 60 45",
+    "Final 45 57"
+   ],
+   "candidates": [
+    "section_body",
+    "section_title",
+    "exercise_continuation",
+    "solution_continuation"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] Resolução: Questão 3: Alternativa D. Aplicando a relação com x ≠ -10 e ∠θ = 45°, obtém-se 28.\n[-1] QUESTÃO 04 — Uma bacia hidrográfica apresenta área de 720 km² e declividade média ∠θ = 15°, registrando índice pluviométrico anual superior ou igual a 300 mm (P ≥ 300 mm).\nBloco alvo:\nEtapa Medida (cm²) Variação (°C)\nContexto seguinte:\n[+1] Inicial 60 45\n[+2] Final 45 57\nCandidatos: section_body, section_title, exercise_continuation, solution_continuation\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "a7556da4eecf4e2e373b0b2959560dbc88c359bf533f2c0d54838e48fd388e52",
+   "gbnf": "root ::= \"section_body\" | \"section_title\" | \"exercise_continuation\" | \"solution_continuation\"",
+   "rotulo_esperado": "exercise_continuation",
+   "resposta_completa_esperada": "exercise_continuation<|im_end|>"
+  },
+  {
+   "id": 121,
+   "template": "T31",
+   "ctx_before": [
+    "b) O resultado correto equivale a 24 unidades, respeitando a condição x ≠ -10.",
+    "c) A medida calculada corresponde a 12π cm³, compatível com o limite superior especificado."
+   ],
+   "target": "d) O parâmetro final converge para √104 unidades após a simplificação algébrica.",
+   "ctx_after": [
+    "Gabarito comentado",
+    "Questão 1: Alternativa B. Aplicando a relação com x ≠ -4 e ∠θ = 45°, obtém-se 12."
+   ],
+   "candidates": [
+    "exercise_start",
+    "alternative",
+    "answer_key_subheading",
+    "answer_key_heading",
+    "cover"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] b) O resultado correto equivale a 24 unidades, respeitando a condição x ≠ -10.\n[-1] c) A medida calculada corresponde a 12π cm³, compatível com o limite superior especificado.\nBloco alvo:\nd) O parâmetro final converge para √104 unidades após a simplificação algébrica.\nContexto seguinte:\n[+1] Gabarito comentado\n[+2] Questão 1: Alternativa B. Aplicando a relação com x ≠ -4 e ∠θ = 45°, obtém-se 12.\nCandidatos: exercise_start, alternative, answer_key_subheading, answer_key_heading, cover\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "4be4dec44b82439d0d095d3306b3e827c3a06b6af1e0b80a391ec8d34e08279e",
+   "gbnf": "root ::= \"exercise_start\" | \"alternative\" | \"answer_key_subheading\" | \"answer_key_heading\" | \"cover\"",
+   "rotulo_esperado": "alternative",
+   "resposta_completa_esperada": "alternative<|im_end|>"
+  },
+  {
+   "id": 989,
+   "template": "T29",
+   "ctx_before": [
+    "D) O parâmetro final converge para √150 unidades após a simplificação algébrica.",
+    "Questão 2 – Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -9. Sabendo que o polinômio P(x) = 9x² + 9x possui soma parcial ∑ de co … circular de raio r = √81 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta."
+   ],
+   "target": "Figura 2: Representação esquemática associada à questão 2 (escala ilustrativa).",
+   "ctx_after": [
+    "A) O valor obtido é 81 cm², pois a relação trigonométrica satisfaz θ = 45°.",
+    "B) O resultado correto equivale a 27 unidades, respeitando a condição x ≠ -9."
+   ],
+   "candidates": [
+    "figure_caption",
+    "page_number",
+    "noise",
+    "footer"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] D) O parâmetro final converge para √150 unidades após a simplificação algébrica.\n[-1] Questão 2 – Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -9. Sabendo que o polinômio P(x) = 9x² + 9x possui soma parcial ∑ de co … circular de raio r = √81 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta.\nBloco alvo:\nFigura 2: Representação esquemática associada à questão 2 (escala ilustrativa).\nContexto seguinte:\n[+1] A) O valor obtido é 81 cm², pois a relação trigonométrica satisfaz θ = 45°.\n[+2] B) O resultado correto equivale a 27 unidades, respeitando a condição x ≠ -9.\nCandidatos: figure_caption, page_number, noise, footer\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "cff2e1a9fb4edbf1a5c17bb6579d1496516728ae74aae1d1aa1a7a1698d2c9a9",
+   "gbnf": "root ::= \"figure_caption\" | \"page_number\" | \"noise\" | \"footer\"",
+   "rotulo_esperado": "figure_caption",
+   "resposta_completa_esperada": "figure_caption<|im_end|>"
+  },
+  {
+   "id": 540,
+   "template": "T29",
+   "ctx_before": [
+    "2 · 2. Transformações Químicas, Energia e Dinâmica Terrestre",
+    "Questão 1: Alternativa A. Aplicando a relação com x ≠ -11 e ∠θ = 30°, obtém-se 29."
+   ],
+   "target": "Questão 2: Alternativa A. Aplicando a relação com x ≠ -8 e ∠θ = 30°, obtém-se 18.",
+   "ctx_after": [
+    "Questão 3: Alternativa C. Aplicando a relação com x ≠ -5 e ∠θ = 45°, obtém-se 17.",
+    "Centro de Ensino Médio Serra Dourada – Documento pedagógico de avaliação interna (9º Ano EF)"
+   ],
+   "candidates": [
+    "answer_key_subheading",
+    "solution_start",
+    "exercise_start"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] 2 · 2. Transformações Químicas, Energia e Dinâmica Terrestre\n[-1] Questão 1: Alternativa A. Aplicando a relação com x ≠ -11 e ∠θ = 30°, obtém-se 29.\nBloco alvo:\nQuestão 2: Alternativa A. Aplicando a relação com x ≠ -8 e ∠θ = 30°, obtém-se 18.\nContexto seguinte:\n[+1] Questão 3: Alternativa C. Aplicando a relação com x ≠ -5 e ∠θ = 45°, obtém-se 17.\n[+2] Centro de Ensino Médio Serra Dourada – Documento pedagógico de avaliação interna (9º Ano EF)\nCandidatos: answer_key_subheading, solution_start, exercise_start\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "7ae507c8cb8681da6d27984aa31194f63e5649bf065464a4e6cb3dc5708ff3cc",
+   "gbnf": "root ::= \"answer_key_subheading\" | \"solution_start\" | \"exercise_start\"",
+   "rotulo_esperado": "solution_start",
+   "resposta_completa_esperada": "solution_start<|im_end|>"
+  },
+  {
+   "id": 237,
+   "template": "T34",
+   "ctx_before": [
+    "Complemento da questão 1: no item final, o valor exato é 8π √8 cm².",
+    "2. a) Para x = 5, obtemos 28. b) A taxa média é 3 unidades por etapa."
+   ],
+   "target": "Complemento da questão 2: no item final, o valor exato é 5π √5 cm².",
+   "ctx_after": [
+    "3. a) Para x = 8, obtemos 71. b) A taxa média é 7 unidades por etapa.",
+    "Complemento da questão 3: no item final, o valor exato é 8π √8 cm²."
+   ],
+   "candidates": [
+    "solution_continuation",
+    "exercise_continuation",
+    "alternative",
+    "section_body",
+    "shared_text"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] Complemento da questão 1: no item final, o valor exato é 8π √8 cm².\n[-1] 2. a) Para x = 5, obtemos 28. b) A taxa média é 3 unidades por etapa.\nBloco alvo:\nComplemento da questão 2: no item final, o valor exato é 5π √5 cm².\nContexto seguinte:\n[+1] 3. a) Para x = 8, obtemos 71. b) A taxa média é 7 unidades por etapa.\n[+2] Complemento da questão 3: no item final, o valor exato é 8π √8 cm².\nCandidatos: solution_continuation, exercise_continuation, alternative, section_body, shared_text\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "79e06df6c81a6bca38f431fd3a1a5df573752a3800d56129966ff27ce3b4712a",
+   "gbnf": "root ::= \"solution_continuation\" | \"exercise_continuation\" | \"alternative\" | \"section_body\" | \"shared_text\"",
+   "rotulo_esperado": "solution_continuation",
+   "resposta_completa_esperada": "solution_continuation<|im_end|>"
+  },
+  {
+   "id": 194,
+   "template": "T33",
+   "ctx_before": [
+    "(C) 12π cm³",
+    "(D) √29 unidades"
+   ],
+   "target": "Gabarito",
+   "ctx_after": [
+    "Questão 1: Alternativa A. Aplicando a relação com x ≠ -4 e ∠θ = 60°, obtém-se 11.",
+    "Questão 2: Alternativa B. Aplicando a relação com x ≠ -5 e ∠θ = 45°, obtém-se 13."
+   ],
+   "candidates": [
+    "cover",
+    "answer_key_heading",
+    "section_body",
+    "exercise_start",
+    "section_title"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] (C) 12π cm³\n[-1] (D) √29 unidades\nBloco alvo:\nGabarito\nContexto seguinte:\n[+1] Questão 1: Alternativa A. Aplicando a relação com x ≠ -4 e ∠θ = 60°, obtém-se 11.\n[+2] Questão 2: Alternativa B. Aplicando a relação com x ≠ -5 e ∠θ = 45°, obtém-se 13.\nCandidatos: cover, answer_key_heading, section_body, exercise_start, section_title\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "eaf2a7be13cf40bb659d48b31f4a5a44ef7cd9d4ef9612b3477ba1997774a3f8",
+   "gbnf": "root ::= \"cover\" | \"answer_key_heading\" | \"section_body\" | \"exercise_start\" | \"section_title\"",
+   "rotulo_esperado": "answer_key_heading",
+   "resposta_completa_esperada": "answer_key_heading<|im_end|>"
+  },
+  {
+   "id": 778,
+   "template": "T29",
+   "ctx_before": [
+    "D) O parâmetro final converge para √89 unidades após a simplificação algébrica.",
+    "Respostas"
+   ],
+   "target": "1 · 1. Funções, Geometria Plana e Relações Métricas",
+   "ctx_after": [
+    "Questão 1: Alternativa C. Aplicando a relação com x ≠ -10 e ∠θ = 30°, obtém-se 29.",
+    "Questão 2: Alternativa B. Aplicando a relação com x ≠ -6 e ∠θ = 45°, obtém-se 19."
+   ],
+   "candidates": [
+    "answer_key_subheading",
+    "section_title",
+    "answer_key_heading",
+    "subject_heading",
+    "cover"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] D) O parâmetro final converge para √89 unidades após a simplificação algébrica.\n[-1] Respostas\nBloco alvo:\n1 · 1. Funções, Geometria Plana e Relações Métricas\nContexto seguinte:\n[+1] Questão 1: Alternativa C. Aplicando a relação com x ≠ -10 e ∠θ = 30°, obtém-se 29.\n[+2] Questão 2: Alternativa B. Aplicando a relação com x ≠ -6 e ∠θ = 45°, obtém-se 19.\nCandidatos: answer_key_subheading, section_title, answer_key_heading, subject_heading, cover\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "9c2eb287961e6692def460695e6e8565d55a608c4202b4a141fc8e08d599a07e",
+   "gbnf": "root ::= \"answer_key_subheading\" | \"section_title\" | \"answer_key_heading\" | \"subject_heading\" | \"cover\"",
+   "rotulo_esperado": "answer_key_subheading",
+   "resposta_completa_esperada": "answer_key_subheading<|im_end|>"
+  },
+  {
+   "id": 712,
+   "template": "T34",
+   "ctx_before": [
+    "b) Calcule a taxa de variação média no intervalo 0 ≤ x ≤ 8.",
+    "c) Expresse a medida final em função de π e √4."
+   ],
+   "target": "Rascunho / Espaço para cálculos da questão 3",
+   "ctx_after": [
+    "04. Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -10. Sabendo que o polinômio P(x) = 2x² + 10x possui soma parcial ∑ de coeficie … circular de raio r = √4 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta.",
+    "Escola Técnica Vale do Sol – Documento pedagógico de avaliação interna (6º Ano EF)"
+   ],
+   "candidates": [
+    "noise",
+    "footer"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] b) Calcule a taxa de variação média no intervalo 0 ≤ x ≤ 8.\n[-1] c) Expresse a medida final em função de π e √4.\nBloco alvo:\nRascunho / Espaço para cálculos da questão 3\nContexto seguinte:\n[+1] 04. Considere um conjunto numérico real em que x ∈ ℝ com x ≠ -10. Sabendo que o polinômio P(x) = 2x² + 10x possui soma parcial ∑ de coeficie … circular de raio r = √4 cm forma ângulo central ∠θ = 45° (com 0° ≤ θ ≥ 15° e π ≈ 3,14), determine o resultado correto da operação proposta.\n[+2] Escola Técnica Vale do Sol – Documento pedagógico de avaliação interna (6º Ano EF)\nCandidatos: noise, footer\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "79a97b6abda71301b4a3ab38d93609787ee96b7130ef6a8a82768ee15de4d2df",
+   "gbnf": "root ::= \"noise\" | \"footer\"",
+   "rotulo_esperado": "noise",
+   "resposta_completa_esperada": "noise<|im_end|>"
+  },
+  {
+   "id": 0,
+   "template": "T29",
+   "ctx_before": [
+    null,
+    null
+   ],
+   "target": "Colégio Estadual Dom Pedro II • Avaliação de Matemática e Ciências (9º Ano EF) • Prof. Carlos Eduardo Menezes",
+   "ctx_after": [
+    "COLÉGIO ESTADUAL DOM PEDRO II – AVALIAÇÃO BIMESTRAL DE MATEMÁTICA E CIÊNCIAS (9º Ano EF)",
+    "ALUNO(A): ____________________________________________________ Nº: _____ TURMA: _______"
+   ],
+   "candidates": [
+    "header",
+    "answer_key_heading",
+    "cover",
+    "subject_heading",
+    "answer_key_subheading"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] (vazio)\n[-1] (vazio)\nBloco alvo:\nColégio Estadual Dom Pedro II • Avaliação de Matemática e Ciências (9º Ano EF) • Prof. Carlos Eduardo Menezes\nContexto seguinte:\n[+1] COLÉGIO ESTADUAL DOM PEDRO II – AVALIAÇÃO BIMESTRAL DE MATEMÁTICA E CIÊNCIAS (9º Ano EF)\n[+2] ALUNO(A): ____________________________________________________ Nº: _____ TURMA: _______\nCandidatos: header, answer_key_heading, cover, subject_heading, answer_key_subheading\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "bbcfcbde71b2fc7e2e0052451cc67f4b5df4ae8c9042404b6e6067cc835210a8",
+   "gbnf": "root ::= \"header\" | \"answer_key_heading\" | \"cover\" | \"subject_heading\" | \"answer_key_subheading\"",
+   "rotulo_esperado": "header",
+   "resposta_completa_esperada": "header<|im_end|>"
+  },
+  {
+   "id": 54,
+   "template": "T29",
+   "ctx_before": [
+    "Questão 2: Alternativa B. Aplicando a relação com x ≠ -8 e ∠θ = 60°, obtém-se 19.",
+    "Questão 3: Alternativa D. Aplicando a relação com x ≠ -11 e ∠θ = 45°, obtém-se 30."
+   ],
+   "target": "Colégio Estadual Dom Pedro II – Documento pedagógico de avaliação interna (9º Ano EF)",
+   "ctx_after": [
+    "Pág. 2",
+    null
+   ],
+   "candidates": [
+    "footer",
+    "noise"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] Questão 2: Alternativa B. Aplicando a relação com x ≠ -8 e ∠θ = 60°, obtém-se 19.\n[-1] Questão 3: Alternativa D. Aplicando a relação com x ≠ -11 e ∠θ = 45°, obtém-se 30.\nBloco alvo:\nColégio Estadual Dom Pedro II – Documento pedagógico de avaliação interna (9º Ano EF)\nContexto seguinte:\n[+1] Pág. 2\n[+2] (vazio)\nCandidatos: footer, noise\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "5f0fc8a7ca8a7939fb2e3a0771495ea7a423abb5c3a8485cc0117b36d31b10ab",
+   "gbnf": "root ::= \"footer\" | \"noise\"",
+   "rotulo_esperado": "footer",
+   "resposta_completa_esperada": "footer<|im_end|>"
+  },
+  {
+   "id": 376,
+   "template": "T32",
+   "ctx_before": [
+    "UNIDADE ESCOLAR SANTOS DUMONT – AVALIAÇÃO BIMESTRAL DE HUMANIDADES E CIÊNCIAS (3º Ano EM)",
+    "Análise textual (Relógio de Pedra e Vento): No pátio antigo a sombra mede o dia, / O vento dobra a folha do caderno, / Cada segundo aprende geometria, / Entre o compasso breve e o traço eterno."
+   ],
+   "target": "Módulo de História",
+   "ctx_after": [
+    "Q1. Durante o século XIX, as transformações nas rotas comerciais e na organização do trabalho urbano impulsionaram debates institucionais sobre representação política e direitos civis em diferentes regiões.",
+    "I - O valor obtido é 48 cm², pois a relação trigonométrica satisfaz θ = 30°."
+   ],
+   "candidates": [
+    "header",
+    "answer_key_subheading",
+    "subject_heading",
+    "section_title"
+   ],
+   "prompt": "<|im_start|>system\nVocê classifica blocos de texto de provas escolares. Responda apenas com o nome do papel.<|im_end|>\n<|im_start|>user\nContexto anterior:\n[-2] UNIDADE ESCOLAR SANTOS DUMONT – AVALIAÇÃO BIMESTRAL DE HUMANIDADES E CIÊNCIAS (3º Ano EM)\n[-1] Análise textual (Relógio de Pedra e Vento): No pátio antigo a sombra mede o dia, / O vento dobra a folha do caderno, / Cada segundo aprende geometria, / Entre o compasso breve e o traço eterno.\nBloco alvo:\nMódulo de História\nContexto seguinte:\n[+1] Q1. Durante o século XIX, as transformações nas rotas comerciais e na organização do trabalho urbano impulsionaram debates institucionais sobre representação política e direitos civis em diferentes regiões.\n[+2] I - O valor obtido é 48 cm², pois a relação trigonométrica satisfaz θ = 30°.\nCandidatos: header, answer_key_subheading, subject_heading, section_title\nQual o papel do bloco alvo?<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_sha256": "f1c496ea978bd4b3b9b4652952c1e5921540ff342464bb3028becbc4bacf40df",
+   "gbnf": "root ::= \"header\" | \"answer_key_subheading\" | \"subject_heading\" | \"section_title\"",
+   "rotulo_esperado": "section_title",
+   "resposta_completa_esperada": "section_title<|im_end|>"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "fonte": "tests/fixtures/txt/enunciado_e_alternativas_multilinha.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Leia o texto a seguir com atenção.\nA Revolução Industrial teve início na Inglaterra, no século XVIII,\ne transformou profundamente os modos de produção, as relações de\ntrabalho e a organização das cidades europeias.\nCom base no texto acima, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "A Revolução Industrial começou na França e se espalhou pela Europa\ndurante o século XIX, sem qualquer impacto sobre a organização\ndas cidades."
+        },
+        {
+          "rotulo": "B",
+          "texto": "A Revolução Industrial teve início na Inglaterra e transformou\nos modos de produção e as relações de trabalho."
+        },
+        {
+          "rotulo": "C",
+          "texto": "A Revolução Industrial não alterou as relações de trabalho,\ntendo impactado apenas o comércio marítimo entre colônias."
+        }
+      ]
+    }
+  ]
+}

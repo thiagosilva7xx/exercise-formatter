@@ -1,0 +1,44 @@
+{
+  "fonte": "tests/fixtures/txt/enunciado_apos_marcador.txt",
+  "formato": "txt",
+  "gerado_por": "parser atual (heurísticas) — pipeline.run_file",
+  "rotulado": false,
+  "exercicios": [
+    {
+      "identificador": "1",
+      "enunciado": "Qual é o processo pelo qual as plantas produzem seu próprio alimento?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Respiração celular"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Fotossíntese"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Digestão"
+        }
+      ]
+    },
+    {
+      "identificador": "2",
+      "enunciado": "Qual gás as plantas absorvem durante a fotossíntese?",
+      "alternativas": [
+        {
+          "rotulo": "A",
+          "texto": "Oxigênio"
+        },
+        {
+          "rotulo": "B",
+          "texto": "Gás carbônico"
+        },
+        {
+          "rotulo": "C",
+          "texto": "Nitrogênio"
+        }
+      ]
+    }
+  ]
+}

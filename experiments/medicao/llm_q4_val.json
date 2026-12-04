@@ -1,0 +1,542 @@
+{
+ "resumo": {
+  "pre@0.5": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "1.0000",
+   "consultados": 255,
+   "trocas": 7,
+   "corrigiu": 7,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "pre@0.7": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9444",
+   "consultados": 255,
+   "trocas": 3,
+   "corrigiu": 3,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "pre@0.8": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9444",
+   "consultados": 255,
+   "trocas": 3,
+   "corrigiu": 3,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "pre@0.9": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9444",
+   "consultados": 255,
+   "trocas": 3,
+   "corrigiu": 3,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "pre@0.95": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9315",
+   "consultados": 255,
+   "trocas": 2,
+   "corrigiu": 2,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "pre@0.98": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "pre@0.99": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "pre@0.995": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "pre@0.999": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "renorm@0.5": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "1.0000",
+   "consultados": 255,
+   "trocas": 7,
+   "corrigiu": 7,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "renorm@0.7": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9444",
+   "consultados": 255,
+   "trocas": 3,
+   "corrigiu": 3,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "renorm@0.8": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9444",
+   "consultados": 255,
+   "trocas": 3,
+   "corrigiu": 3,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "renorm@0.9": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9444",
+   "consultados": 255,
+   "trocas": 3,
+   "corrigiu": 3,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "renorm@0.95": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9315",
+   "consultados": 255,
+   "trocas": 2,
+   "corrigiu": 2,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": 0.0
+  },
+  "renorm@0.98": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "renorm@0.99": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "renorm@0.995": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "renorm@0.999": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 255,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  },
+  "sem_llm": {
+   "exercicios": "1.0000",
+   "solucoes": "1.0000",
+   "secoes": "0.9067",
+   "consultados": 0,
+   "trocas": 0,
+   "corrigiu": 0,
+   "estragou": 0,
+   "sem_gabarito": 0,
+   "dano": null
+  }
+ },
+ "documentos": [
+  {
+   "doc": "val_0001_T29",
+   "consultas": 12,
+   "extracao": 0.04246020000027784,
+   "parser": 0.008330599999680999,
+   "llm": 13.522312200006127,
+   "subida_incluida": 10.330960799999957
+  },
+  {
+   "doc": "val_0002_T30",
+   "consultas": 3,
+   "extracao": 0.017672399999355548,
+   "parser": 0.003284200000052806,
+   "llm": 3.5643772999992507,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0003_T31",
+   "consultas": 3,
+   "extracao": 0.04827800000020943,
+   "parser": 0.00417600000037055,
+   "llm": 4.559821099999681,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0004_T32",
+   "consultas": 5,
+   "extracao": 0.02856429999883403,
+   "parser": 0.0034434000008332077,
+   "llm": 5.7066228999992745,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0005_T33",
+   "consultas": 10,
+   "extracao": 0.03430309999930614,
+   "parser": 0.0054959999997663544,
+   "llm": 12.5141700999975,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0006_T34",
+   "consultas": 5,
+   "extracao": 0.026941599999190657,
+   "parser": 0.004652899999200599,
+   "llm": 6.241875600002459,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0007_T29",
+   "consultas": 13,
+   "extracao": 0.05212030000075174,
+   "parser": 0.008279899999251938,
+   "llm": 16.53061919999709,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0008_T30",
+   "consultas": 3,
+   "extracao": 0.023853200000303332,
+   "parser": 0.003249600000344799,
+   "llm": 3.5948915999997553,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0009_T31",
+   "consultas": 3,
+   "extracao": 0.058063800001036725,
+   "parser": 0.004177499999059364,
+   "llm": 4.754725300002974,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0010_T32",
+   "consultas": 5,
+   "extracao": 0.03846789999988687,
+   "parser": 0.003656199998658849,
+   "llm": 5.804231800000707,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0011_T33",
+   "consultas": 10,
+   "extracao": 0.030730500000572647,
+   "parser": 0.005341799998859642,
+   "llm": 12.330936800000927,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0012_T34",
+   "consultas": 6,
+   "extracao": 0.02832240000134334,
+   "parser": 0.004718700000012177,
+   "llm": 8.367795199998,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0013_T29",
+   "consultas": 12,
+   "extracao": 0.04800479999903473,
+   "parser": 0.008207700000639306,
+   "llm": 20.525193700003,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0014_T30",
+   "consultas": 3,
+   "extracao": 0.026557799999864073,
+   "parser": 0.003560900000593392,
+   "llm": 4.5826818000023195,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0015_T31",
+   "consultas": 3,
+   "extracao": 0.06099489999905927,
+   "parser": 0.0042424000002938556,
+   "llm": 5.485405900000842,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0016_T32",
+   "consultas": 5,
+   "extracao": 0.036172500000247965,
+   "parser": 0.003504300000713556,
+   "llm": 7.372771800000919,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0017_T33",
+   "consultas": 10,
+   "extracao": 0.03356000000167114,
+   "parser": 0.005326099999365397,
+   "llm": 11.080410699998538,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0018_T34",
+   "consultas": 6,
+   "extracao": 0.02753830000074231,
+   "parser": 0.0046701999999640975,
+   "llm": 7.595196099997338,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0019_T29",
+   "consultas": 13,
+   "extracao": 0.04859129999931611,
+   "parser": 0.007988600000317092,
+   "llm": 15.126021399997626,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0020_T30",
+   "consultas": 3,
+   "extracao": 0.024495300000126008,
+   "parser": 0.0033310999988316325,
+   "llm": 3.495693900000333,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0021_T31",
+   "consultas": 3,
+   "extracao": 0.056873400000768015,
+   "parser": 0.004179500001555425,
+   "llm": 4.4273716999996395,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0022_T32",
+   "consultas": 5,
+   "extracao": 0.03623110000080487,
+   "parser": 0.0034670999993977603,
+   "llm": 5.367377500000657,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0023_T33",
+   "consultas": 10,
+   "extracao": 0.03136840000115626,
+   "parser": 0.005338200000551296,
+   "llm": 11.26250169999912,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0024_T34",
+   "consultas": 5,
+   "extracao": 0.026015499999630265,
+   "parser": 0.004712099998869235,
+   "llm": 5.936714100000245,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0025_T29",
+   "consultas": 12,
+   "extracao": 0.045013200000539655,
+   "parser": 0.008053000001382316,
+   "llm": 14.208379299998342,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0026_T30",
+   "consultas": 3,
+   "extracao": 0.024207700000260957,
+   "parser": 0.003292600000349921,
+   "llm": 3.231972300001871,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0027_T31",
+   "consultas": 4,
+   "extracao": 0.05966409999928146,
+   "parser": 0.00426789999983157,
+   "llm": 5.891861800002516,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0028_T32",
+   "consultas": 5,
+   "extracao": 0.03627349999987928,
+   "parser": 0.0034308999984205,
+   "llm": 5.5391467999997985,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0029_T33",
+   "consultas": 10,
+   "extracao": 0.03072500000052969,
+   "parser": 0.005311900000378955,
+   "llm": 10.609548299997186,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0030_T34",
+   "consultas": 5,
+   "extracao": 0.02330889999939245,
+   "parser": 0.004552899999907822,
+   "llm": 5.859696900000927,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0031_T29",
+   "consultas": 11,
+   "extracao": 0.0442626999993081,
+   "parser": 0.00803009999981441,
+   "llm": 12.694122900004004,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0032_T30",
+   "consultas": 3,
+   "extracao": 0.0241026999992755,
+   "parser": 0.003284799999164534,
+   "llm": 3.230854999997973,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0033_T31",
+   "consultas": 4,
+   "extracao": 0.06019640000158688,
+   "parser": 0.004263999999238877,
+   "llm": 5.704291599997305,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0034_T32",
+   "consultas": 4,
+   "extracao": 0.036010699999678764,
+   "parser": 0.0036469000006036367,
+   "llm": 4.7417634000030375,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0035_T33",
+   "consultas": 10,
+   "extracao": 0.032301200000802055,
+   "parser": 0.005478600000060396,
+   "llm": 10.647114400000646,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0036_T34",
+   "consultas": 5,
+   "extracao": 0.023946100000102888,
+   "parser": 0.004603800000040792,
+   "llm": 5.636755800000174,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0037_T29",
+   "consultas": 12,
+   "extracao": 0.044227299998965464,
+   "parser": 0.008079900000666385,
+   "llm": 13.553862500000832,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0038_T30",
+   "consultas": 3,
+   "extracao": 0.023577399999339832,
+   "parser": 0.003354899999976624,
+   "llm": 3.254079099999217,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0039_T31",
+   "consultas": 3,
+   "extracao": 0.059142699999938486,
+   "parser": 0.004158700001426041,
+   "llm": 4.121478399998523,
+   "subida_incluida": null
+  },
+  {
+   "doc": "val_0040_T32",
+   "consultas": 5,
+   "extracao": 0.03814079999938258,
+   "parser": 0.0034737999994831625,
+   "llm": 5.0840456999994785,
+   "subida_incluida": null
+  }
+ ],
+ "tempo_por_documento_s": {
+  "media": 7.886114867500146,
+  "mediana": 5.86695729999974,
+  "max": 20.581406200002675
+ },
+ "modelo": "<DADOS>/modelos/qwen15-Q4_K_M.gguf",
+ "subida_do_servidor_s": 10.330960799999957
+}
